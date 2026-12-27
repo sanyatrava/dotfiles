@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Hydra Launcher
+Comment=Game Launcher
+Exec=/home/ddr/.local/bin/hydralauncher.AppImage --disable-gpu --ozone-platform=x11 %U
+Icon=hydralauncher
+Terminal=false
+Type=Application
+Categories=Game;
+StartupWMClass=hydralauncher
+MimeType=x-scheme-handler/hydralauncher;

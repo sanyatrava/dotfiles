@@ -1,0 +1,15 @@
+# История, кеши и секреты
+home/.zsh_history
+home/.bash_history
+home/.local/share/keyrings/
+home/.config/*/Cookies
+home/.config/*/Login Data
+home/.config/*/Sessions/
+home/.config/*/Cache/
+home/.config/*/Code/Cache/
+home/.config/*/Code/CachedData/
+*.pem
+*.key
+*.p12
+*.kdbx
+*.env

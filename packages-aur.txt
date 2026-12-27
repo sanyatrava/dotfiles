@@ -1,0 +1,15 @@
+ai.storyteller.artcraft-launcher
+ai.storyteller.deckcraft
+happ-desktop-bin
+portproton
+telegram-desktop-bin
+tg-ws-proxy
+tmog-bin
+ttf-times-new-roman
+visual-studio-code-bin
+waypaper
+yandex-browser
+yay
+yay-debug
+zapret-git
+zen-browser-bin

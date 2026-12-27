@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Factorio
+Exec=env "/home/ddr/PortProton/data/scripts/start.sh" "/home/ddr/PortProton/data/prefixes/DEFAULT/drive_c/GOG Games/Factorio/bin/x64/factorio.exe"
+Type=Application
+Categories=Game
+StartupNotify=true
+Path=/home/ddr/PortProton/data/scripts/
+Icon=/home/ddr/PortProton/data/img/Factorio.png

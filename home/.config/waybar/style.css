@@ -1,0 +1,78 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Terminess Nerd Font", "Terminus", "Noto Sans CJK JP", "Noto Sans Symbols 2", "DejaVu Sans", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    color: #cdc8b2;
+    border-bottom: 1px solid #cdc8b2;
+}
+
+#workspaces button {
+    color: #6b685c;
+    background: transparent;
+    padding: 0 8px;
+}
+
+#workspaces button.active {
+    color: #000000;
+    background-color: #cdc8b2;
+}
+
+#workspaces button.urgent {
+    color: #000000;
+    background-color: #c8102e;
+}
+
+#workspaces button:hover {
+    color: #f2eedd;
+    background: #2a2924;
+}
+
+#custom-separator {
+    color: #55534a;
+    padding: 0 4px;
+}
+
+#window, #cpu, #memory, #network, #clock, #custom-media, #language, #tray, #custom-tray-arrow {
+    color: #cdc8b2;
+    background: transparent;
+    padding: 0 6px;
+}
+
+#network.disconnected {
+    color: #c8102e;
+}
+
+tooltip {
+    background: #000000;
+    border: 1px solid #cdc8b2;
+}
+
+tooltip label {
+    color: #cdc8b2;
+}
+
+#language {
+    font-weight: bold;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+#custom-tray-arrow:hover {
+    color: #f2eedd;
+    background: #2a2924;
+}

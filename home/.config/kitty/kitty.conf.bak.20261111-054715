@@ -1,0 +1,19 @@
+shell /usr/bin/zsh
+env SHELL=/usr/bin/zsh
+
+font_family             Terminess Nerd Font                                                                                                                                                                       
+font_size               13.5                                                                                                                                                                                      
+disable_ligatures       always                                                                                                                                                                                    
+text_composition_strategy legacy                                                                                                                                                                                  
+                                                                                                                                                                                                                  
+window_padding_width    6                                                                                                                                                                                         
+hide_window_decorations yes                                                                                                                                                                                       
+confirm_os_window_close 0                                                                                                                                                                                         
+enable_audio_bell       no                                                                                                                                                                                        
+cursor_shape            block                                                                                                                                                                                     
+cursor_blink_interval   0                                                                                                                                                                                         
+background_opacity      1.0                                                                                                                                                                                     
+
+
+
+include ~/.config/theme/kitty.conf                                                                                                                                                                                  

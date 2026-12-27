@@ -1,0 +1,73 @@
+source = ~/.config/theme/hyprlock.conf
+
+
+general {
+    hide_cursor = true
+    grace = 0
+}
+
+background {
+    monitor =
+    path = /home/ddr/Pictures/Wallpapers/2c6c3f936892a060dbffebc0a5c30a39.jpg
+    color = rgba(000000ff)
+    blur_passes = 1
+    brightness = 0.6
+    vignette = 0
+}
+
+input-field {
+    monitor =
+    size = 320, 36
+    rounding = 0
+    outline_thickness = 1
+    outer_color = $ink
+    inner_color = $paper
+    font_color = $ink
+    check_color = $warn
+    fail_color = $alert
+    capslock_color = $alert
+    dots_size = 0.25
+    dots_spacing = 0.2
+    fade_on_empty = false
+    hide_input = false
+    font_family = Terminess Nerd Font
+    placeholder_text = password:
+    fail_text = access denied [$ATTEMPTS]
+    position = 0, -20
+    halign = center
+    valign = center
+}
+
+label {
+    monitor =
+    text = cmd[update:1000] date +"[ %H:%M:%S ]"
+    color = rgba(d8d4c3ff)
+    font_size = 56
+    font_family = Terminess Nerd Font
+    position = 0, 120
+    halign = center
+    valign = center
+}
+
+label {
+    monitor =
+    text = cmd[update:60000] date +"%Y-%m-%d  %a"
+    color = rgba(6b685cff)
+    font_size = 16
+    font_family = Terminess Nerd Font
+    position = 0, 70
+    halign = center
+    valign = center
+}
+
+label {
+    monitor =
+    text = /home/$USER   [ locked ]
+    color = rgba(d8d4c3ff)
+    font_size = 14
+    font_family = Terminess Nerd Font
+    position = 0, -80
+    halign = center
+    valign = center
+}
+
